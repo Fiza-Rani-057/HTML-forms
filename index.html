@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form>
+        <fieldset style="background-color: aqua; color: black;">
+        <legend> <b>Personal Inforamtion</b></legend> <br> 
+        <label for="username">Name</label>
+        <input type="text" id="username" placeholder="Enter Your Name"
+        maxlength="8" size="10" value="username"> <br> <br>
+        <label for="user contact no">Contact No</label>
+<input type="number" id="user contact no" placeholder="Enter Your Number"
+      value="user contact no">
+ <br><br>
+     <br>
+    <label for="123">Tel</label>
+    <input type="tel" name="tel" id="123" placeholder="123abc" value="tel"> <br> <br>
+    <label for="456">Password</label>
+    <input type="password" name="Password" id="456" placeholder="eg:123"
+    size="10" maxlength="10"> <br>
+    <br>
+    <label for="color">Color</label>
+    <input type="color" name="color" id="color"> <br> <br>
+    <label for="eg:2,3,6"> Date</label>
+    <input type="date" name="date" id="eg:2,3,6" value="234">
+    <br><br>
+    <label for="5'oclock">Time</label>
+    <input type="time" name="time" id="5'oclock" value="time">
+    <br><br>
+    <label for="datetime">Date Time</label>
+    <input type="datetime" name="datetime" id="datetime" value="dt"> <br> <br>
+    <label for="dtl">Date Time Local</label>
+    <input type="datetime-local" name="date tl" id="dtl" value="datetl">
+     <br> <br>
+    <label for="month">Month</label>
+    <input type="month" name="month name" id="month" value="month"> <br> <br>
+    <label for="e-mail">E-Mail</label>
+    <input type="email" name="user email" id="e-mail" size="15" maxlength="10"
+    value="e-mail" placeholder="Enter Your E-Mail"> 
+    <br><br>
+    </fieldset>
+    <fieldset style="background-color: antiquewhite;color: blue;">
+    <h2>Radio Buttons</h2>
+    <p>Gender</p>
+    <input type="radio" name="gender">
+    <label for="male">Male</label>
+    <input type="radio" name="gender">
+    <label for="female">Female</label>
+    <input type="radio" name="gender">
+    <label for="others">Others</label>
+    </fieldset>
+    <fieldset style="background-color: bisque;color: blueviolet;">
+    <h2>Check Box</h2>
+    <p>Subjects</p>
+    <label for=""> Maths</label>
+    <input type="checkbox" checked>
+    <label for="">Science</label>
+    <input type="checkbox" checked>
+    <label for=""> Urdu</label>
+    <input type="checkbox" checked>
+    <label for="">English</label>
+    <input type="checkbox" checked>
+    <label for=""> Computer</label>
+    <input type="checkbox" checked>
+    </fieldset>
+    <fieldset style="background-color: beige;color:navy;">
+    <h2>Dropdown</h2>
+    <p>Country</p>
+    <select name="pak">
+        <option disabled> Select Country</option>
+        <option value="pak" id="pak"> Pakistan</option>
+        <option value="ind" id="Ind">India</option>
+        <option value="iran" id="iran">Iran</option>
+        <option value="Arg" id="arg"> Argentina</option>
+        <option value="Rom" id="rom">Romania</option>
+        <option value="africa" id="africa">Africa</option>
+        <option value="USA" id="USA"> USA</option>
+        <option value="spain" id="spain">Spain</option>
+        <option value="SA" id="SA">Saudi Arabia</option>
+        <option value="UAE" id="uae"> Dubai</option>
+    </select>
+    </fieldset>
+    <fieldset style="background-color: blanchedalmond;color: navy;">
+    <h2>File</h2>
+     <input type="file" multiple>
+     <input type="file" accept="Image/*">
+     </fieldset>
+    </form>
+</body>
+</html>
